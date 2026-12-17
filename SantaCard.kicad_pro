@@ -662,13 +662,18 @@
       {
         "filename": "SantaCard.kicad_sch",
         "name": "SantaCard",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "e2136fec-bdb8-4770-b772-48f66ab52422"
       }
     ],
-    "used_designators": "AE1,C1,D1,R1,U1",
+    "used_designators": "AE1,C1,D1-5,R1,U1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "e2136fec-bdb8-4770-b772-48f66ab52422",
+      "SantaCard"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

@@ -974,7 +974,7 @@
 		)
 	)
 	(junction
-		(at 90.17 81.28)
+		(at 90.17 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0731277b-3aa1-4cf9-9fbe-f71019159f64")
@@ -1023,7 +1023,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 81.28) (xy 68.58 63.5)
+			(xy 68.58 134.62) (xy 68.58 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1063,7 +1063,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 81.28) (xy 68.58 81.28)
+			(xy 90.17 93.98) (xy 90.17 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579b1f08-61af-4724-b2f9-f0011bf559b1")
+	)
+	(wire
+		(pts
+			(xy 90.17 134.62) (xy 68.58 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1073,7 +1083,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 81.28) (xy 90.17 81.28)
+			(xy 90.17 123.19) (xy 90.17 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c46590-381a-4947-bd06-95889dcfd324")
+	)
+	(wire
+		(pts
+			(xy 111.76 134.62) (xy 90.17 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1093,6 +1113,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 134.62) (xy 90.17 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "868bcbc9-e0b5-465a-be11-a7796b303e8a")
+	)
+	(wire
+		(pts
 			(xy 73.66 62.23) (xy 90.17 62.23)
 		)
 		(stroke
@@ -1100,6 +1130,26 @@
 			(type default)
 		)
 		(uuid "883caf36-60ee-4635-af96-8e141fd0e974")
+	)
+	(wire
+		(pts
+			(xy 90.17 106.68) (xy 90.17 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c454cdf-51cb-4bf2-b4cc-3f432f831d03")
+	)
+	(wire
+		(pts
+			(xy 90.17 81.28) (xy 90.17 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9285ff81-2f2e-4389-a918-2e51a279d942")
 	)
 	(wire
 		(pts
@@ -1133,7 +1183,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 74.93) (xy 111.76 81.28)
+			(xy 111.76 74.93) (xy 111.76 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1170,6 +1220,99 @@
 			(type default)
 		)
 		(uuid "f1d5ee34-a08e-4dc0-a54b-e8dab3c3ee52")
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e69635f-3913-4e29-8332-58474343e8c9")
+		(property "Reference" "D3"
+			(at 93.98 90.4874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 93.98 93.0274 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 90.17 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c97c55d-d30d-43b3-b7da-0dcee84fe9c1")
+		)
+		(pin "2"
+			(uuid "536b4993-1286-4360-a641-fb99e2dd46b3")
+		)
+		(instances
+			(project "SantaCard"
+				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -1245,7 +1388,7 @@
 			(uuid "9a86e7d4-1c83-4e6b-95d5-05d926d90a5f")
 		)
 		(instances
-			(project "HackerCard"
+			(project "SantaCard"
 				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
 					(reference "C1")
 					(unit 1)
@@ -1255,7 +1398,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 90.17 77.47 0)
+		(at 90.17 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1266,7 +1409,7 @@
 		(fields_autoplaced yes)
 		(uuid "4cf3ef71-ba3e-4130-aba7-bba06b2ff81c")
 		(property "Reference" "R1"
-			(at 92.71 76.1999 0)
+			(at 92.71 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1276,8 +1419,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47"
-			(at 92.71 78.7399 0)
+		(property "Value" "235"
+			(at 92.71 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1288,7 +1431,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.392 77.47 90)
+			(at 88.392 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1299,7 +1442,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 77.47 0)
+			(at 90.17 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1310,7 +1453,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 90.17 77.47 0)
+			(at 90.17 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1327,7 +1470,7 @@
 			(uuid "961ad6bf-af66-4283-a8e2-fc3806eade7a")
 		)
 		(instances
-			(project "HackerCard"
+			(project "SantaCard"
 				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
 					(reference "R1")
 					(unit 1)
@@ -1469,7 +1612,7 @@
 			(uuid "a6bee15e-ea59-4700-9ba6-0b28d5d4d04d")
 		)
 		(instances
-			(project "HackerCard"
+			(project "SantaCard"
 				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
 					(reference "U1")
 					(unit 1)
@@ -1562,9 +1705,102 @@
 			(uuid "3f24d145-1482-484e-a50a-db0d2e494d3a")
 		)
 		(instances
-			(project "HackerCard"
+			(project "SantaCard"
 				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3fe38f2-7bf7-4307-b12f-cc41c289cc5d")
+		(property "Reference" "D2"
+			(at 93.98 77.7874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 93.98 80.3274 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 90.17 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 90.17 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 90.17 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "825bc67e-16f6-46b8-be15-f33c375066c6")
+		)
+		(pin "2"
+			(uuid "918ac8ab-766f-4980-b3c4-b4f9fc1a8443")
+		)
+		(instances
+			(project "SantaCard"
+				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -1644,9 +1880,195 @@
 			(uuid "1dcdad84-1860-46fa-8dcb-c09637fbcad3")
 		)
 		(instances
-			(project "HackerCard"
+			(project "SantaCard"
 				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
 					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edffd1b8-1116-4b4b-9471-a165f2bb0f4e")
+		(property "Reference" "D5"
+			(at 93.98 112.0774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 93.98 114.6174 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 90.17 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 90.17 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 90.17 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27e5b4e6-2767-490b-ae79-db6d37a0782a")
+		)
+		(pin "2"
+			(uuid "4b8a7c74-1a4a-4c9c-a251-91d188c1f12f")
+		)
+		(instances
+			(project "SantaCard"
+				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 102.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa580e9f-0402-4dc2-a980-895e1e007dfb")
+		(property "Reference" "D4"
+			(at 93.98 103.1874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 93.98 105.7274 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69df8bb0-3572-4b90-a358-59db17697565")
+		)
+		(pin "2"
+			(uuid "73fcfd90-d830-495d-9191-9e23a819a035")
+		)
+		(instances
+			(project "SantaCard"
+				(path "/e2136fec-bdb8-4770-b772-48f66ab52422"
+					(reference "D4")
 					(unit 1)
 				)
 			)
